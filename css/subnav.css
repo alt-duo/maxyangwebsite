@@ -1,0 +1,11 @@
+/* dropdown under a top-level nav item: indented list in the mobile menu, hover/focus menu on desktop */
+.has-subnav { position: relative; }
+.subnav { margin: 12px 0 0 16px; }
+.subnav a { display: inline-block; padding: 6px 0; color: inherit; }
+.subnav a:hover, .subnav a[aria-current] { text-decoration: underline; text-underline-offset: 4px; }
+@media (min-width: 1024px) {
+  .subnav { position: absolute; top: 100%; left: 0; margin: 0; padding-top: 10px; white-space: nowrap; opacity: 0; visibility: hidden; transition: opacity .15s; }
+  .subnav li { background: #ffd5af; border-radius: 6px; box-shadow: 0 6px 18px rgba(0, 0, 0, .25); }
+  .subnav a { display: block; padding: 10px 16px; }
+  .has-subnav:hover .subnav, .has-subnav:focus-within .subnav { opacity: 1; visibility: visible; }
+}
